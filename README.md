@@ -55,7 +55,7 @@ docker-compose -f docker-compose.dev.yml up --build
    Open `http://localhost:8000/web` for chat UI.
    Check `http://localhost:8000/health` for health status.
 
-## Stop
+## Docker Lifecycle Commands
 
 1. Stop containers:
 
@@ -69,13 +69,13 @@ docker-compose -f docker-compose.dev.yml down
 docker-compose -f docker-compose.dev.yml up
 ```
 
-3. Rebuild only when dependencies/Dockerfile changed:
+3. Rebuild and start (when dependencies or Dockerfile changed):
 
 ```bash
 docker-compose -f docker-compose.dev.yml up --build
 ```
 
-4. Optional cleanup with volumes:
+4. Optional full cleanup (remove containers + volumes):
 
 ```bash
 docker-compose -f docker-compose.dev.yml down -v
