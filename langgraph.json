@@ -1,0 +1,6 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "reflection-agent": "./reflection/reflection_agent.py:create_reflection_agent_dev"
+  }
+}

@@ -1,0 +1,15 @@
+asyncpg
+fastapi
+langchain
+langchain-openai
+langfuse
+langgraph
+langgraph-checkpoint-postgres
+psycopg
+psycopg-pool
+psycopg2-binary
+pydantic
+python-dotenv
+tavily-python
+typing-extensions
+uvicorn
